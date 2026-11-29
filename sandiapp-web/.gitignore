@@ -28,3 +28,7 @@ coverage
 .env
 .env.local
 .env.*.local
+
+# Archivos de entorno con valores reales (no versionar)
+.env.*
+!.env.example
